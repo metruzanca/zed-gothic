@@ -8,7 +8,10 @@ repository = "https://github.com/metruzanca/zed-gothic"
 
 [language_servers.gothic]
 name = "Gothic Language Server"
-language = "Gothic"
+languages = ["Gothic"]
+
+[language_servers.gothic.language_ids]
+"Gothic" = "gothic"
 
 [grammars.gothic]
 repository = "https://github.com/metruzanca/tree-sitter-gothic"
