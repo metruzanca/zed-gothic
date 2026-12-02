@@ -1,0 +1,15 @@
+id = "gothic"
+name = "Gothic"
+description = "Gothic language support."
+version = "0.1.0"
+schema_version = 1
+authors = ["metruzanca"]
+repository = "https://github.com/metruzanca/zed-gothic"
+
+[language_servers.gothic]
+name = "Gothic Language Server"
+language = "Gothic"
+
+[grammars.gothic]
+repository = "https://github.com/metruzanca/tree-sitter-gothic"
+commit = "15dfd99121b0e4c2ef51eaf0da42aaa1d1226d14"

@@ -1,0 +1,17 @@
+name = "Gothic"
+grammar = "gothic"
+path_suffixes = ["gth"]
+line_comments = ["// "]
+tab_size = 4
+hard_tabs = true
+autoclose_before = ";:.,=}])>"
+brackets = [
+    { start = "{", end = "}", close = true, newline = true },
+    { start = "(", end = ")", close = true, newline = false },
+    { start = "[", end = "]", close = true, newline = false },
+    { start = "<", end = ">", close = true, newline = false },
+    { start = "\"", end = "\"", close = true, newline = false, not_in = ["comment", "string"] },
+    { start = "'", end = "'", close = true, newline = false, not_in = ["comment", "string"] },
+    { start = "`", end = "`", close = true, newline = false, not_in = ["comment", "string"] },
+]
+word_characters = ["-", "@"]
